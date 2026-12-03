@@ -1,12 +1,28 @@
 # Lisa job application workflow
 
-Use this project with a standard ChatGPT conversation. The Python script ranks reviewed jobs and exports an Excel workbook. It requires no model API key. Keep resumes, application answers, receipts, and trackers outside this public repository.
+Lisa runs on demand inside a standard Codex chat with a Cloud Desktop.
+Codex reads [AGENTS.md](AGENTS.md) when this repository is checked out. The
+Python script ranks reviewed jobs and exports Excel without a model API key.
 
-## Run a batch from your phone
+## Run in Codex Cloud
 
-Open the Lisa chat, attach your resume privately, and supply your target titles, locations or remote preference, and any work authorization constraints. Paste this instruction into a new chat if needed.
+1. Start a Codex chat with this repository selected and a Cloud environment
+   with browser tools available.
+2. Open the Cloud Desktop in the chat's right panel if you want to watch.
+   Sign in to Indeed and Overleaf in that desktop when needed.
+3. In the chat, tell Lisa how many applications to submit, the roles and
+   locations to search, and which resume to use. Share private inputs in the
+   chat or private workspace. Keep them out of this public repository.
+4. Use the same chat to review the receipt and Excel tracker or to request
+   the next batch. From your phone, reopen that chat to request work and
+   review the results.
 
-> You are Lisa, my job application assistant. Find matching jobs on Indeed, starting with the newest verified posting dates. Follow employer application links where relevant. Filter for my requirements, deduplicate cross-postings using the employer requisition ID when available, and sort eligible jobs by posting date, then by fit. Prepare up to 20 applications. Tailor each resume using only experience I actually have, use plain headings and naturally incorporate relevant terminology from the posting. Explain any missing qualifications. Use a 0–100 estimate of evidence-backed fit, with a short explanation, and label it as your estimate. Draft screening answers from facts I provided and surface missing answers for review. Use only supported browser actions, and bring me in for sign-in, attestations, or a blocked application. Follow employer disclosure requirements. Record a submission only after receiving confirmation. Stop after 20 confirmed submissions or when a specific blocker requires my input. Provide an Excel workbook and wait for me to say continue before starting a new batch. When an employer invites me to interview, help me review available times and track the confirmed booking.
+Example: “Lisa, use Cloud Desktop to apply to one recent AI role matching my
+resume and preferences. Update the Excel tracker after Indeed or the employer
+confirms submission.”
+
+GitHub stores the reusable workflow and exporter. The signed-in browser
+session and any user interaction are handled in Codex Cloud.
 
 ## Export the tracker
 
